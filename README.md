@@ -16,3 +16,5 @@ The project is a small module that suggests categories for different service req
 # Result 
 
 The model accuracy is 66.7%, preformes well over guessing at 25% but not reliable to be used without human review in its current state. 
+
+Morten
